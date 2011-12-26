@@ -1,4 +1,4 @@
-# Bracketeer main preferences page
+# Main preferences page
 
 In this preferences page you can set the <a href="#HyperlinkManipulator">hyperlink manipulator</a>. <br>
 
