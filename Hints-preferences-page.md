@@ -27,7 +27,11 @@ In this page you can set the preferences for enabling hints, when to show each s
 
 Notice that the configurations are per editor type (Java, C/C++, etc...) according to the tab selected.
 
-<a name="EnableHints"></a>The "Display hint in editor" checkbox can be used to enable/disable showing hint. You can do this also using the toolbar button <img style="border: 1px solid ; width: 16px; height: 15px;" alt="" src="https://github.com/chookapp/Bracketeer/raw/master/Bracketeer/icons/hint.gif" hspace="0" vspace="0"> or by pressing Ctrl+B, Ctrl+H (the "Enable hints in editor" command).
+<a name="EnableHints"></a>The "**Display hint in editor**" checkbox can be used to enable/disable showing hint. You can do this also using the toolbar button <img style="border: 1px solid ; width: 16px; height: 15px;" alt="" src="https://github.com/chookapp/Bracketeer/raw/master/Bracketeer/icons/hint.gif" hspace="0" vspace="0"> or by pressing Ctrl+B, Ctrl+H (the "Enable hints in editor" command).
+
+The "**Always show hint when hovering**" checkbox can be used to disable/enable showing a hint when hovering over a "}". If enabled, the hint would be shown even if the hint's "Display hints in editor" is disabled or if there are less than "Min lines between brackets" lines between the opening and closing brackets.
+
+"**Max length when hovered**" - When hovering over a "}", the hint's length would be this value (overriding the the hint's "Max length" parameter). This setting is applicable only if "Always show hint when hovering" is enabled.
 
 ## Using this preferences page
 First select the "statement type" on the left and then configure it on the right.
@@ -53,4 +57,4 @@ Each editor has it's own supported statements (only C/C++ has "preprocessor" and
 ## Screen shot
 
 This is how the preferences page looks like:  
-<img style="width: 607px; height: 592px;" alt="This is how the preferences page looks like" src="https://github.com/chookapp/Bracketeer/raw/master/Bracketeer/doc/hintsPref.JPG"><br>
+<img style="width: 645px; height: 627px;" alt="This is how the preferences page looks like" src="https://github.com/chookapp/Bracketeer/raw/master/Bracketeer/doc/hintsPref.JPG"><br>
