@@ -44,7 +44,7 @@ Select on of the "highlighting types", on the left, and then the colors, on the 
 ## Surrounding brackets
 This section is dedicated for bracket pairs surrounding the cursor. 
 
-The "Enable" checkbox can be used to enable/disable highlighting of surrounding brackets. You can do this also using the toolbar button <img style="width: 18px; height: 14px;" alt="" src="https://github.com/chookapp/Bracketeer/raw/master/Bracketeer/icons/surrounding.gif"> or by pressing Ctrl+B, Ctrl+S (the "Enable surrounding brackets" command).
+The "Enable" checkbox can be used to enable/disable highlighting of surrounding brackets. You can do this also using the toolbar button <img style="width: 18px; height: 14px;" alt="" src="https://github.com/chookapp/Bracketeer/raw/master/Bracketeer/icons/surrounding.gif"> or by pressing Ctrl+[, Ctrl+S (the "Enable surrounding brackets" command).
 
 You can choose which bracket pairs would highlighted ("{" , "[", etc..) and how many.
 You can also ignore pairs whose brackets are close to each other.
