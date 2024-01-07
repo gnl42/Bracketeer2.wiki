@@ -9,10 +9,10 @@ Notice that the configurations are per editor type (Java, C/C++, etc...) accordi
 <table style="text-align: left; width: 100%;" border="0" cellpadding="2" cellspacing="2">
   <tr>
     <td style="vertical-align: top; width: 50%;">Brackets surrounding the cursor screen shot:<br/>
-      <img style="width: 520px; height: 67px;" alt="Brackets surrounding the cursor screen shot" src="https://github.com/gnl42/Bracketeer2/tree/main/doc/surrounding.JPG"/>
+      <img style="width: 520px; height: 67px;" alt="Brackets surrounding the cursor screen shot" src="doc/surrounding.JPG"/>
     </td>
     <td style="vertical-align: top;">Missing brackets screen shot:<br/>
-      <img style="width: 325px; height: 145px;" alt="Missing brackets screen shot" src="https://github.com/gnl42/Bracketeer2/tree/main/doc/missing.JPG"/>
+      <img style="width: 325px; height: 145px;" alt="Missing brackets screen shot" src="doc/missing.JPG"/>
     </td>
   </tr>
 </table>
