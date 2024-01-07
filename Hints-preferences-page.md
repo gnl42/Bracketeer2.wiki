@@ -7,15 +7,15 @@ The hints are **not** stored in the file, and cannot be edited (they are automat
   <tbody>
     <tr>
       <td style="vertical-align: top; width: 50%;">Some nested statements screen shot:<br>
-      <img style="width: 512px; height: 384px;" alt="Some nested statements screen shot" src="https://github.com/chookapp/Bracketeer/raw/master/Bracketeer/doc/all.JPG"><br>
+      <img style="width: 512px; height: 384px;" alt="Some nested statements screen shot" src="https://github.com/gnl42/Bracketeer2/tree/main/doc/all.JPG"><br>
       </td>
       <td style="vertical-align: top;">"if-else" screen shot:<br>
-      <img style="width: 401px; height: 324px;" alt="if-else screen shot" src="https://github.com/chookapp/Bracketeer/raw/master/Bracketeer/doc/if.JPG"><br>
+      <img style="width: 401px; height: 324px;" alt="if-else screen shot" src="https://github.com/gnl42/Bracketeer2/tree/main/doc/if.JPG"><br>
       </td>
     </tr>
     <tr>
       <td style="vertical-align: top;">Preprocessor (C/C++ only) screen shot:<br>
-      <img style="width: 356px; height: 304px;" alt="Preprocessot (C/C++ only) screen shot" src="https://github.com/chookapp/Bracketeer/raw/master/Bracketeer/doc/preprocessor.JPG"><br>
+      <img style="width: 356px; height: 304px;" alt="Preprocessot (C/C++ only) screen shot" src="https://github.com/gnl42/Bracketeer2/tree/main/doc/preprocessor.JPG"><br>
       </td>
       <td style="vertical-align: top;"><br>
       </td>
@@ -27,7 +27,7 @@ In this page you can set the preferences for enabling hints, when to show each s
 
 Notice that the configurations are per editor type (Java, C/C++, etc...) according to the tab selected.
 
-<a name="EnableHints"></a>The "**Display hint in editor**" checkbox can be used to enable/disable showing hint. You can do this also using the toolbar button <img style="border: 1px solid ; width: 16px; height: 15px;" alt="" src="https://github.com/chookapp/Bracketeer/raw/master/Bracketeer/icons/hint.gif" hspace="0" vspace="0"> or by pressing Ctrl+[, Ctrl+H (the "Enable hints in editor" command).
+<a name="EnableHints"></a>The "**Display hint in editor**" checkbox can be used to enable/disable showing hint. You can do this also using the toolbar button <img style="border: 1px solid ; width: 16px; height: 15px;" alt="" src="https://github.com/gnl42/Bracketeer2/raw/master/Bracketeer/icons/hint.gif" hspace="0" vspace="0"> or by pressing Ctrl+[, Ctrl+H (the "Enable hints in editor" command).
 
 The "**Always show hint when hovering**" checkbox can be used to disable/enable showing a hint when hovering over a "}". If enabled, the hint would be shown even if the hint's "Display hints in editor" is disabled or if there are less than "Min lines between brackets" lines between the opening and closing brackets.
 
@@ -57,4 +57,4 @@ Each editor has it's own supported statements (only C/C++ has "preprocessor" and
 ## Screen shot
 
 This is how the preferences page looks like:  
-<img style="width: 645px; height: 627px;" alt="This is how the preferences page looks like" src="https://github.com/chookapp/Bracketeer/raw/master/Bracketeer/doc/hintsPref.JPG"><br>
+<img style="width: 645px; height: 627px;" alt="This is how the preferences page looks like" src="https://github.com/gnl42/Bracketeer2/tree/main/doc/hintsPref.JPG"><br>

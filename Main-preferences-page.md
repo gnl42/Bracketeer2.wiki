@@ -13,11 +13,11 @@ would direct you to the statement).<br>
     <tr>
       <td style="vertical-align: top; width: 50%;">"Hint" hyperlink screen shot:<br>
       <br>
-      <img style="width: 497px; height: 384px;" alt="&quot;Hint&quot; hyperlink screen shot" src="https://github.com/chookapp/Bracketeer/raw/master/Bracketeer/doc/all-surrounding-hyperlink.JPG"><br>
+      <img style="width: 497px; height: 384px;" alt="&quot;Hint&quot; hyperlink screen shot" src="https://github.com/gnl42/Bracketeer2/tree/main/doc/all-surrounding-hyperlink.JPG"><br>
       </td>
       <td style="vertical-align: top;">Bracket pair hyperlink screen shot:<br>
       <br>
-      <img style="width: 463px; height: 376px;" alt="Bracket pair hyperlink screen shot" src="https://github.com/chookapp/Bracketeer/raw/master/Bracketeer/doc/bracket-hyperlink.JPG"><br>
+      <img style="width: 463px; height: 376px;" alt="Bracket pair hyperlink screen shot" src="https://github.com/gnl42/Bracketeer2/tree/main/doc/bracket-hyperlink.JPG"><br>
       </td>
     </tr>
   </tbody>
