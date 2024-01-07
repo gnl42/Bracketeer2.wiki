@@ -17,7 +17,7 @@ would direct you to the statement).<br>
       </td>
       <td style="vertical-align: top;">Bracket pair hyperlink screen shot:<br>
       <br>
-      <img style="width: 463px; height: 376px;" alt="Bracket pair hyperlink screen shot" src="https://github.com/gnl42/Bracketeer2/tree/main/doc/bracket-hyperlink.JPG"><br>
+      <img style="width: 463px; height: 376px;" alt="Bracket pair hyperlink screen shot" src="doc/bracket-hyperlink.JPG"><br>
       </td>
     </tr>
   </tbody>
