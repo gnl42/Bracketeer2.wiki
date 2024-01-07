@@ -1,4 +1,4 @@
-Welcome to the Bracketeer2 wiki! (forked from [Bracketeer wiki](https://github.com/chookapp/Bracketeer/wiki)
+Welcome to the Bracketeer2 wiki! (forked from [Bracketeer wiki](https://github.com/chookapp/Bracketeer/wiki))
 
 Help pages
 ----------
