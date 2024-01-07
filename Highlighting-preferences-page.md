@@ -41,7 +41,7 @@ Select on of the "highlighting types", on the left, and then the colors, on the 
 ## Surrounding brackets
 This section is dedicated for bracket pairs surrounding the cursor.
 
-The "Enable" checkbox can be used to enable/disable highlighting of surrounding brackets. You can do this also using the toolbar button <img style="width: 18px; height: 14px;" alt="" src="https://github.com/gnl42/Bracketeer2/raw/master/Bracketeer/icons/surrounding.gif"> or by pressing Ctrl+[, Ctrl+S (the "Enable surrounding brackets" command).
+The "Enable" checkbox can be used to enable/disable highlighting of surrounding brackets. You can do this also using the toolbar button <img style="width: 18px; height: 14px;" alt="" src="icons/surrounding.gif"/> or by pressing Ctrl+[, Ctrl+S (the "Enable surrounding brackets" command).
 
 You can choose which bracket pairs would highlighted ("{" , "[", etc..) and how many.
 You can also ignore pairs whose brackets are close to each other.
@@ -49,7 +49,7 @@ You can also ignore pairs whose brackets are close to each other.
 <a name="MouseHover"></a>
 ## Mouse hover
 
-"**Show matching pairs of the brackets near the hover point**" - If enabled, when you hover near a bracket, the bracket pair will be highlighted automatically (up to 4 pairs can be highlighted at once). You can also enable/disable this option using the toolbar button <img style="width: 18px; height: 16px;" alt="" src="../icons/hoveredBrackets.gif"> or by using a key binding you define for the "Enable hovered brackets" command.
+"**Show matching pairs of the brackets near the hover point**" - If enabled, when you hover near a bracket, the bracket pair will be highlighted automatically (up to 4 pairs can be highlighted at once). You can also enable/disable this option using the toolbar button <img style="width: 18px; height: 16px;" alt="" src="icons/hoveredBrackets.gif"/> or by using a key binding you define for the "Enable hovered brackets" command.
 
 "**Show popup with the pair of the hovered bracket (if not visible)**" - If enabled, when hovering over a "}" (a closing curly bracket) whose matching opening bracket (i.e. "{") is outside the visible screen boundaries, a popup window will appear, above the editor, with 3 lines surrounding the opening bracket (one line before and one line after).
 
@@ -60,4 +60,4 @@ You can also ignore pairs whose brackets are close to each other.
 
 This is how the preferences page looks like:
 
-<img style="width: 646px; height: 630px;" alt="This is how the preferences page looks like" src="https://github.com/gnl42/Bracketeer2/tree/main/doc/BracketHighlightingPref.JPG">
+<img style="width: 646px; height: 630px;" alt="This is how the preferences page looks like" src="doc/BracketHighlightingPref.JPG"/>
