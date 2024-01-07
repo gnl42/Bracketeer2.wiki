@@ -55,4 +55,4 @@ Each editor has it's own supported statements (only C/C++ has "preprocessor" and
 ## Screen shot
 
 This is how the preferences page looks like:
-<img style="width: 645px; height: 627px;" alt="This is how the preferences page looks like" src="https://github.com/gnl42/Bracketeer2/tree/main/doc/hintsPref.JPG"><br>
+<img style="width: 645px; height: 627px;" alt="This is how the preferences page looks like" src="doc/hintsPref.JPG"/><br/>
